@@ -4,7 +4,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const HISTORY_DIR = path.join(root, "data/history/scenes");
+const HISTORY_DIR = process.env.VERCEL
+  ? path.join("/tmp", "rechenabenteuer-history")
+  : path.join(root, "data/history/scenes");
 let writeQueue = Promise.resolve();
 
 function sceneIdFromTitle(title) {

@@ -5,7 +5,9 @@ import OpenAI from "openai";
 import { taskSchema } from "./roundSchema.js";
 import { validateRound } from "./validateRound.js";
 
-const GENERATED_DIR = path.resolve("runtime/generated");
+const GENERATED_DIR = process.env.VERCEL
+  ? path.join("/tmp", "rechenabenteuer-generated")
+  : path.resolve("runtime/generated");
 const TEXT_MODEL = process.env.OPENAI_TEXT_MODEL || "gpt-5.6-terra";
 const IMAGE_MODEL = process.env.OPENAI_IMAGE_MODEL || "gpt-image-2";
 

@@ -7,7 +7,10 @@ import { listHistory } from "./historyStore.js";
 import { validateRound } from "./validateRound.js";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const BANK_DIR = path.join(root, "data/question-bank");
+const BUNDLED_BANK_FILE = path.join(root, "data/question-bank/rounds.json");
+const BANK_DIR = process.env.VERCEL
+  ? path.join("/tmp", "rechenabenteuer-question-bank")
+  : path.join(root, "data/question-bank");
 const BANK_FILE = path.join(BANK_DIR, "rounds.json");
 let writeQueue = Promise.resolve();
 
@@ -21,6 +24,9 @@ async function readBank() {
     return JSON.parse(await fs.readFile(BANK_FILE, "utf8"));
   } catch (error) {
     if (error.code !== "ENOENT") throw error;
+    if (process.env.VERCEL) {
+      return JSON.parse(await fs.readFile(BUNDLED_BANK_FILE, "utf8"));
+    }
     return { schemaVersion: 1, rounds: [] };
   }
 }
