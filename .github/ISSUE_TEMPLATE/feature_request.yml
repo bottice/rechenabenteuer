@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an improvement or a new learning experience
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or learning need
+      description: What should become easier or more useful?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: textarea
+    id: audience
+    attributes:
+      label: Learner or teacher scenario
+      description: Explain who benefits and in which everyday or classroom situation.

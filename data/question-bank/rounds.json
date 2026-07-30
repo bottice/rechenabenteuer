@@ -1,0 +1,3007 @@
+{
+  "schemaVersion": 1,
+  "rounds": [
+    {
+      "title": "Besuch im Tierpark",
+      "sceneAlt": "Illustrierter Eingang eines Tierparks",
+      "sceneImage": "/assets/tierpark-scene.png",
+      "boards": [
+        {
+          "title": "Öffnungszeiten",
+          "rows": [
+            {
+              "label": "Winter",
+              "value": "10–16 Uhr"
+            },
+            {
+              "label": "Sommer",
+              "value": "10–18 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Eintritt",
+          "rows": [
+            {
+              "label": "Erwachsene",
+              "value": "6 €"
+            },
+            {
+              "label": "Kinder",
+              "value": "4 €"
+            },
+            {
+              "label": "Gruppe ab 5",
+              "value": "3 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann schließt der Tierpark im Winter?",
+          "answer": "16",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Öffnungszeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              16
+            ],
+            "operators": [],
+            "claim": 16
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Mia besucht mit ihrer Mutter und zwei Geschwistern den Tierpark. Wie viel kostet der Eintritt zusammen?",
+          "answer": "18",
+          "suffix": "€",
+          "hint": "Rechne zuerst den Eintritt für die drei Kinder aus.",
+          "equationTokens": [
+            "1",
+            "×",
+            "6 €",
+            "+",
+            "3",
+            "×",
+            "4 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              1,
+              6,
+              3,
+              4
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 18
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Im Gehege sind 6 Ziegen. 8 Schafe kommen dazu. Später gehen 3 Tiere in den Stall. Wie viele bleiben draußen?",
+          "answer": "11",
+          "suffix": "Tiere",
+          "hint": "Rechne 6 + 8 und ziehe danach 3 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              6,
+              8,
+              3
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 11
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Jede der 6 Ziegen bekommt 3 Möhren. Wie viele Möhren werden gebraucht?",
+          "answer": "18",
+          "suffix": "Möhren",
+          "hint": "Rechne 6 · 3.",
+          "equationTokens": [
+            "6",
+            "×",
+            "3",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              6,
+              3
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 18
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "binary",
+          "options": [],
+          "prompt": "Kann das stimmen? Eine Mutter mit drei Kindern bezahlt zusammen 20 €.",
+          "answer": "nein",
+          "suffix": "",
+          "hint": "Berechne den Preis und vergleiche ihn mit 20 €.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              1,
+              6,
+              3,
+              4
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 20
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "f157ce496861dc2bd4",
+      "source": "curated"
+    },
+    {
+      "title": "Ein Morgen in der Bäckerei",
+      "sceneAlt": "Illustrierte freundliche Bäckerei mit Brot und Brezeln",
+      "sceneImage": "/assets/baeckerei-scene.png",
+      "boards": [
+        {
+          "title": "Öffnungszeiten",
+          "rows": [
+            {
+              "label": "Mo–Fr",
+              "value": "7–18 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "7–14 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Preise",
+          "rows": [
+            {
+              "label": "Brezel",
+              "value": "2 €"
+            },
+            {
+              "label": "Brötchen",
+              "value": "1 €"
+            },
+            {
+              "label": "Apfelsaft",
+              "value": "3 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann schließt die Bäckerei am Samstag?",
+          "answer": "14",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Öffnungszeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              14
+            ],
+            "operators": [],
+            "claim": 14
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Lina kauft 3 Brezeln und 2 Apfelsäfte. Wie viel bezahlt sie?",
+          "answer": "12",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "3",
+            "×",
+            "2 €",
+            "+",
+            "2",
+            "×",
+            "3 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              3,
+              2,
+              2,
+              3
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 12
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Im Korb liegen 24 Brötchen. 12 werden verkauft, dann kommen 8 frische dazu. Wie viele liegen jetzt im Korb?",
+          "answer": "20",
+          "suffix": "Brötchen",
+          "hint": "Ziehe zuerst 12 ab und addiere dann 8.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              24,
+              12,
+              8
+            ],
+            "operators": [
+              "-",
+              "+"
+            ],
+            "claim": 20
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Auf 5 Blechen liegen jeweils 6 Brezeln. Wie viele Brezeln sind es?",
+          "answer": "30",
+          "suffix": "Brezeln",
+          "hint": "Rechne 5 · 6.",
+          "equationTokens": [
+            "5",
+            "×",
+            "6",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              5,
+              6
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 30
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "number",
+          "options": [],
+          "prompt": "Ben behauptet: Vier Brezeln kosten 10 €. Verbessere seinen Fehler: Wie viel kosten sie wirklich?",
+          "answer": "8",
+          "suffix": "€",
+          "hint": "Nutze den Preis einer Brezel und rechne 4-mal so viel.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              4,
+              2
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 10
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "c8b85dedfc317e05bd",
+      "source": "curated"
+    },
+    {
+      "title": "Einkaufen auf dem Wochenmarkt",
+      "sceneAlt": "Illustrierter Wochenmarkt mit Obst- und Gemüseständen",
+      "sceneImage": "/assets/wochenmarkt-scene.png",
+      "boards": [
+        {
+          "title": "Marktzeiten",
+          "rows": [
+            {
+              "label": "Mittwoch",
+              "value": "8–13 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "8–15 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Preise",
+          "rows": [
+            {
+              "label": "Apfelkorb",
+              "value": "4 €"
+            },
+            {
+              "label": "Möhrenbund",
+              "value": "2 €"
+            },
+            {
+              "label": "Blumenstrauß",
+              "value": "5 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann schließt der Markt am Samstag?",
+          "answer": "15",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Marktzeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              15
+            ],
+            "operators": [],
+            "claim": 15
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Emil kauft 2 Apfelkörbe und 3 Möhrenbunde. Wie viel bezahlt er?",
+          "answer": "14",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "4 €",
+            "+",
+            "3",
+            "×",
+            "2 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              4,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 14
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Am Stand liegen 35 Äpfel. 9 werden verkauft, dann kommen 12 dazu. Wie viele Äpfel liegen jetzt dort?",
+          "answer": "38",
+          "suffix": "Äpfel",
+          "hint": "Ziehe zuerst 9 ab und addiere dann 12.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              35,
+              9,
+              12
+            ],
+            "operators": [
+              "-",
+              "+"
+            ],
+            "claim": 38
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "In 7 Kisten liegen jeweils 4 Kürbisse. Wie viele Kürbisse sind es?",
+          "answer": "28",
+          "suffix": "Kürbisse",
+          "hint": "Rechne 7 · 4.",
+          "equationTokens": [
+            "7",
+            "×",
+            "4",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              7,
+              4
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 28
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 4 € + 5 €",
+            "2 + 4 € + 5 €",
+            "4 × 5 €"
+          ],
+          "prompt": "Mia kauft zwei Apfelkörbe und einen Blumenstrauß. Welche Rechnung passt zu ihrem Einkauf?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Überlege: Was wird zweimal gekauft und was nur einmal?",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              4,
+              5
+            ],
+            "operators": [
+              "*",
+              "+"
+            ],
+            "claim": 13
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "93658f77b13f8b088d",
+      "source": "curated"
+    },
+    {
+      "title": "Nachmittag in der Bücherei",
+      "sceneAlt": "Illustrierte Kinderbücherei mit Bücherregalen",
+      "sceneImage": "/assets/buecherei-scene.png",
+      "boards": [
+        {
+          "title": "Ausleihzeiten",
+          "rows": [
+            {
+              "label": "Mittwoch",
+              "value": "9–17 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "9–13 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Bücherflohmarkt",
+          "rows": [
+            {
+              "label": "Bilderbuch",
+              "value": "4 €"
+            },
+            {
+              "label": "Lesezeichen",
+              "value": "2 €"
+            },
+            {
+              "label": "Hörbuch",
+              "value": "5 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Samstag?",
+          "answer": "13",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Ausleihzeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              13
+            ],
+            "operators": [],
+            "claim": 13
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Leni kauft 2-mal Bilderbuch und 3-mal Lesezeichen. Wie viel bezahlt Leni?",
+          "answer": "14",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "4 €",
+            "+",
+            "3",
+            "×",
+            "2 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              4,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 14
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 32 Bücher da. 14 kommen dazu, danach werden 9 weggeräumt. Wie viele bleiben?",
+          "answer": "37",
+          "suffix": "Bücher",
+          "hint": "Rechne zuerst 32 + 14 und ziehe dann 9 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              32,
+              14,
+              9
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 37
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 6 Gruppen mit jeweils 4 Bücher. Wie viele sind es zusammen?",
+          "answer": "24",
+          "suffix": "Bücher",
+          "hint": "Rechne 6 · 4.",
+          "equationTokens": [
+            "6",
+            "×",
+            "4",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              6,
+              4
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 24
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 4 € + 3 × 2 €",
+            "2 + 4 € + 2 €",
+            "3 × 6 €"
+          ],
+          "prompt": "Leni kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              4,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 14
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "8f50ebdea445def58d",
+      "source": "curated"
+    },
+    {
+      "title": "Schwimmen im Hallenbad",
+      "sceneAlt": "Illustriertes familienfreundliches Hallenbad",
+      "sceneImage": "/assets/hallenbad-scene.png",
+      "boards": [
+        {
+          "title": "Badezeiten",
+          "rows": [
+            {
+              "label": "Dienstag",
+              "value": "9–18 Uhr"
+            },
+            {
+              "label": "Sonntag",
+              "value": "9–16 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Kiosk",
+          "rows": [
+            {
+              "label": "Eintritt",
+              "value": "5 €"
+            },
+            {
+              "label": "Saft",
+              "value": "2 €"
+            },
+            {
+              "label": "Obstbecher",
+              "value": "3 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Sonntag?",
+          "answer": "16",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Badezeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              16
+            ],
+            "operators": [],
+            "claim": 16
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Noah kauft 2-mal Eintritt und 3-mal Saft. Wie viel bezahlt Noah?",
+          "answer": "16",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "5 €",
+            "+",
+            "3",
+            "×",
+            "2 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              5,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 16
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 28 Schwimmnudeln da. 12 kommen dazu, danach werden 7 weggeräumt. Wie viele bleiben?",
+          "answer": "33",
+          "suffix": "Schwimmnudeln",
+          "hint": "Rechne zuerst 28 + 12 und ziehe dann 7 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              28,
+              12,
+              7
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 33
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 5 Gruppen mit jeweils 6 Schwimmnudeln. Wie viele sind es zusammen?",
+          "answer": "30",
+          "suffix": "Schwimmnudeln",
+          "hint": "Rechne 5 · 6.",
+          "equationTokens": [
+            "5",
+            "×",
+            "6",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              5,
+              6
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 30
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 5 € + 3 × 2 €",
+            "2 + 5 € + 2 €",
+            "3 × 7 €"
+          ],
+          "prompt": "Noah kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              5,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 16
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "2f115a711e3a0a7982",
+      "source": "curated"
+    },
+    {
+      "title": "Basteln beim Schulfest",
+      "sceneAlt": "Illustriertes Schulfest mit Basteltischen",
+      "sceneImage": "/assets/schulfest-scene.png",
+      "boards": [
+        {
+          "title": "Festzeiten",
+          "rows": [
+            {
+              "label": "Freitag",
+              "value": "9–18 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "9–15 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Verkaufsstand",
+          "rows": [
+            {
+              "label": "Freundschaftsband",
+              "value": "3 €"
+            },
+            {
+              "label": "Papierstern",
+              "value": "2 €"
+            },
+            {
+              "label": "Glitzerkarte",
+              "value": "4 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Samstag?",
+          "answer": "15",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Festzeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              15
+            ],
+            "operators": [],
+            "claim": 15
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Mia kauft 2-mal Freundschaftsband und 3-mal Papierstern. Wie viel bezahlt Mia?",
+          "answer": "12",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "3 €",
+            "+",
+            "3",
+            "×",
+            "2 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              3,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 12
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 24 Karten da. 16 kommen dazu, danach werden 9 weggeräumt. Wie viele bleiben?",
+          "answer": "31",
+          "suffix": "Karten",
+          "hint": "Rechne zuerst 24 + 16 und ziehe dann 9 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              24,
+              16,
+              9
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 31
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 4 Gruppen mit jeweils 6 Karten. Wie viele sind es zusammen?",
+          "answer": "24",
+          "suffix": "Karten",
+          "hint": "Rechne 4 · 6.",
+          "equationTokens": [
+            "4",
+            "×",
+            "6",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              4,
+              6
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 24
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 3 € + 3 × 2 €",
+            "2 + 3 € + 2 €",
+            "3 × 5 €"
+          ],
+          "prompt": "Mia kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              3,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 12
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "3d3c9dc09f3ba98594",
+      "source": "curated"
+    },
+    {
+      "title": "Ausflug mit dem Bus",
+      "sceneAlt": "Illustrierter Reisebus an einer Haltestelle",
+      "sceneImage": "/assets/busausflug-scene.png",
+      "boards": [
+        {
+          "title": "Abfahrtszeiten",
+          "rows": [
+            {
+              "label": "Schultag",
+              "value": "9–15 Uhr"
+            },
+            {
+              "label": "Ferientag",
+              "value": "9–17 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Fahrkarten",
+          "rows": [
+            {
+              "label": "Kinderticket",
+              "value": "3 €"
+            },
+            {
+              "label": "Tagesticket",
+              "value": "6 €"
+            },
+            {
+              "label": "Gepäckmarke",
+              "value": "2 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Ferientag?",
+          "answer": "17",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Abfahrtszeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              17
+            ],
+            "operators": [],
+            "claim": 17
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Emil kauft 2-mal Kinderticket und 3-mal Tagesticket. Wie viel bezahlt Emil?",
+          "answer": "24",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "3 €",
+            "+",
+            "3",
+            "×",
+            "6 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              3,
+              3,
+              6
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 24
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 36 Sitzplätze da. 8 kommen dazu, danach werden 11 weggeräumt. Wie viele bleiben?",
+          "answer": "33",
+          "suffix": "Sitzplätze",
+          "hint": "Rechne zuerst 36 + 8 und ziehe dann 11 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              36,
+              8,
+              11
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 33
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 7 Gruppen mit jeweils 4 Sitzplätze. Wie viele sind es zusammen?",
+          "answer": "28",
+          "suffix": "Sitzplätze",
+          "hint": "Rechne 7 · 4.",
+          "equationTokens": [
+            "7",
+            "×",
+            "4",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              7,
+              4
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 28
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 3 € + 3 × 6 €",
+            "2 + 3 € + 6 €",
+            "3 × 9 €"
+          ],
+          "prompt": "Emil kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              3,
+              3,
+              6
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 24
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "8226d31a5aac0d4102",
+      "source": "curated"
+    },
+    {
+      "title": "Einkauf im Blumenladen",
+      "sceneAlt": "Illustrierter heller Blumenladen",
+      "sceneImage": "/assets/blumenladen-scene.png",
+      "boards": [
+        {
+          "title": "Ladenzeiten",
+          "rows": [
+            {
+              "label": "Mittwoch",
+              "value": "9–18 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "9–14 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Preise",
+          "rows": [
+            {
+              "label": "Tulpe",
+              "value": "2 €"
+            },
+            {
+              "label": "Kleine Pflanze",
+              "value": "5 €"
+            },
+            {
+              "label": "Grußkarte",
+              "value": "3 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Samstag?",
+          "answer": "14",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Ladenzeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              14
+            ],
+            "operators": [],
+            "claim": 14
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Lina kauft 2-mal Tulpe und 3-mal Kleine Pflanze. Wie viel bezahlt Lina?",
+          "answer": "19",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "2 €",
+            "+",
+            "3",
+            "×",
+            "5 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              2,
+              3,
+              5
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 19
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 25 Blumen da. 18 kommen dazu, danach werden 12 weggeräumt. Wie viele bleiben?",
+          "answer": "31",
+          "suffix": "Blumen",
+          "hint": "Rechne zuerst 25 + 18 und ziehe dann 12 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              25,
+              18,
+              12
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 31
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 6 Gruppen mit jeweils 5 Blumen. Wie viele sind es zusammen?",
+          "answer": "30",
+          "suffix": "Blumen",
+          "hint": "Rechne 6 · 5.",
+          "equationTokens": [
+            "6",
+            "×",
+            "5",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              6,
+              5
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 30
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 2 € + 3 × 5 €",
+            "2 + 2 € + 5 €",
+            "3 × 7 €"
+          ],
+          "prompt": "Lina kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              2,
+              3,
+              5
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 19
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "ff004d8bb9e5c127c5",
+      "source": "curated"
+    },
+    {
+      "title": "Stöbern im Spielzeugladen",
+      "sceneAlt": "Illustrierter Spielzeugladen mit bunten Regalen",
+      "sceneImage": "/assets/spielzeugladen-scene.png",
+      "boards": [
+        {
+          "title": "Ladenzeiten",
+          "rows": [
+            {
+              "label": "Donnerstag",
+              "value": "9–18 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "9–16 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Preise",
+          "rows": [
+            {
+              "label": "Springseil",
+              "value": "4 €"
+            },
+            {
+              "label": "Kreisel",
+              "value": "3 €"
+            },
+            {
+              "label": "Murmelbeutel",
+              "value": "2 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Samstag?",
+          "answer": "16",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Ladenzeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              16
+            ],
+            "operators": [],
+            "claim": 16
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Ben kauft 2-mal Springseil und 3-mal Kreisel. Wie viel bezahlt Ben?",
+          "answer": "17",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "4 €",
+            "+",
+            "3",
+            "×",
+            "3 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              4,
+              3,
+              3
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 17
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 40 Bausteine da. 15 kommen dazu, danach werden 18 weggeräumt. Wie viele bleiben?",
+          "answer": "37",
+          "suffix": "Bausteine",
+          "hint": "Rechne zuerst 40 + 15 und ziehe dann 18 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              40,
+              15,
+              18
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 37
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 8 Gruppen mit jeweils 5 Bausteine. Wie viele sind es zusammen?",
+          "answer": "40",
+          "suffix": "Bausteine",
+          "hint": "Rechne 8 · 5.",
+          "equationTokens": [
+            "8",
+            "×",
+            "5",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              8,
+              5
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 40
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 4 € + 3 × 3 €",
+            "2 + 4 € + 3 €",
+            "3 × 7 €"
+          ],
+          "prompt": "Ben kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              4,
+              3,
+              3
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 17
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "9746e9d2e2a3dcb5aa",
+      "source": "curated"
+    },
+    {
+      "title": "Pause in der Eisdiele",
+      "sceneAlt": "Illustrierte Eisdiele mit bunten Eissorten",
+      "sceneImage": "/assets/eisdiele-scene.png",
+      "boards": [
+        {
+          "title": "Öffnungszeiten",
+          "rows": [
+            {
+              "label": "Werktag",
+              "value": "9–19 Uhr"
+            },
+            {
+              "label": "Sonntag",
+              "value": "9–18 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Eiskarte",
+          "rows": [
+            {
+              "label": "Eine Kugel",
+              "value": "2 €"
+            },
+            {
+              "label": "Waffel",
+              "value": "1 €"
+            },
+            {
+              "label": "Saft",
+              "value": "3 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Sonntag?",
+          "answer": "18",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Öffnungszeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              18
+            ],
+            "operators": [],
+            "claim": 18
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Sofia kauft 2-mal Eine Kugel und 3-mal Waffel. Wie viel bezahlt Sofia?",
+          "answer": "7",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "2 €",
+            "+",
+            "3",
+            "×",
+            "1 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              2,
+              3,
+              1
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 7
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 30 Eiswaffeln da. 20 kommen dazu, danach werden 13 weggeräumt. Wie viele bleiben?",
+          "answer": "37",
+          "suffix": "Eiswaffeln",
+          "hint": "Rechne zuerst 30 + 20 und ziehe dann 13 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              30,
+              20,
+              13
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 37
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 9 Gruppen mit jeweils 3 Eiswaffeln. Wie viele sind es zusammen?",
+          "answer": "27",
+          "suffix": "Eiswaffeln",
+          "hint": "Rechne 9 · 3.",
+          "equationTokens": [
+            "9",
+            "×",
+            "3",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              9,
+              3
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 27
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 2 € + 3 × 1 €",
+            "2 + 2 € + 1 €",
+            "3 × 3 €"
+          ],
+          "prompt": "Sofia kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              2,
+              3,
+              1
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 7
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "329f6a5884fceef984",
+      "source": "curated"
+    },
+    {
+      "title": "Ein Tag auf dem Bauernhof",
+      "sceneAlt": "Illustrierter Bauernhof mit Tieren und Scheune",
+      "sceneImage": "/assets/bauernhof-scene.png",
+      "boards": [
+        {
+          "title": "Hofzeiten",
+          "rows": [
+            {
+              "label": "Mittwoch",
+              "value": "9–16 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "9–17 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Hofladen",
+          "rows": [
+            {
+              "label": "Milch",
+              "value": "2 €"
+            },
+            {
+              "label": "Eierkorb",
+              "value": "4 €"
+            },
+            {
+              "label": "Honig",
+              "value": "5 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Samstag?",
+          "answer": "17",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Hofzeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              17
+            ],
+            "operators": [],
+            "claim": 17
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Jonas kauft 2-mal Milch und 3-mal Eierkorb. Wie viel bezahlt Jonas?",
+          "answer": "16",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "2 €",
+            "+",
+            "3",
+            "×",
+            "4 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              2,
+              3,
+              4
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 16
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 42 Äpfel da. 16 kommen dazu, danach werden 19 weggeräumt. Wie viele bleiben?",
+          "answer": "39",
+          "suffix": "Äpfel",
+          "hint": "Rechne zuerst 42 + 16 und ziehe dann 19 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              42,
+              16,
+              19
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 39
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 7 Gruppen mit jeweils 6 Äpfel. Wie viele sind es zusammen?",
+          "answer": "42",
+          "suffix": "Äpfel",
+          "hint": "Rechne 7 · 6.",
+          "equationTokens": [
+            "7",
+            "×",
+            "6",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              7,
+              6
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 42
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 2 € + 3 × 4 €",
+            "2 + 2 € + 4 €",
+            "3 × 6 €"
+          ],
+          "prompt": "Jonas kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              2,
+              3,
+              4
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 16
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "22f6d61cce4df13399",
+      "source": "curated"
+    },
+    {
+      "title": "Training im Sportverein",
+      "sceneAlt": "Illustrierter Sportplatz mit trainierenden Kindern",
+      "sceneImage": "/assets/sportverein-scene.png",
+      "boards": [
+        {
+          "title": "Trainingszeiten",
+          "rows": [
+            {
+              "label": "Dienstag",
+              "value": "9–17 Uhr"
+            },
+            {
+              "label": "Freitag",
+              "value": "9–18 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Vereinskiosk",
+          "rows": [
+            {
+              "label": "Wasser",
+              "value": "1 €"
+            },
+            {
+              "label": "Müsliriegel",
+              "value": "2 €"
+            },
+            {
+              "label": "Ballkarte",
+              "value": "4 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Freitag?",
+          "answer": "18",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Trainingszeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              18
+            ],
+            "operators": [],
+            "claim": 18
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Oskar kauft 2-mal Wasser und 3-mal Müsliriegel. Wie viel bezahlt Oskar?",
+          "answer": "8",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "1 €",
+            "+",
+            "3",
+            "×",
+            "2 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              1,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 8
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 35 Hütchen da. 12 kommen dazu, danach werden 8 weggeräumt. Wie viele bleiben?",
+          "answer": "39",
+          "suffix": "Hütchen",
+          "hint": "Rechne zuerst 35 + 12 und ziehe dann 8 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              35,
+              12,
+              8
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 39
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 6 Gruppen mit jeweils 5 Hütchen. Wie viele sind es zusammen?",
+          "answer": "30",
+          "suffix": "Hütchen",
+          "hint": "Rechne 6 · 5.",
+          "equationTokens": [
+            "6",
+            "×",
+            "5",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              6,
+              5
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 30
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 1 € + 3 × 2 €",
+            "2 + 1 € + 2 €",
+            "3 × 3 €"
+          ],
+          "prompt": "Oskar kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              1,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 8
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "444ad46bd1fc7759a5",
+      "source": "curated"
+    },
+    {
+      "title": "Besuch in der Postfiliale",
+      "sceneAlt": "Illustrierte freundliche Postfiliale",
+      "sceneImage": "/assets/postfiliale-scene.png",
+      "boards": [
+        {
+          "title": "Öffnungszeiten",
+          "rows": [
+            {
+              "label": "Montag",
+              "value": "9–18 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "9–13 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Schalterpreise",
+          "rows": [
+            {
+              "label": "Briefmarke",
+              "value": "1 €"
+            },
+            {
+              "label": "Postkarte",
+              "value": "2 €"
+            },
+            {
+              "label": "Kleines Paket",
+              "value": "5 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Samstag?",
+          "answer": "13",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Öffnungszeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              13
+            ],
+            "operators": [],
+            "claim": 13
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Clara kauft 2-mal Briefmarke und 3-mal Postkarte. Wie viel bezahlt Clara?",
+          "answer": "8",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "1 €",
+            "+",
+            "3",
+            "×",
+            "2 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              1,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 8
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 38 Briefe da. 21 kommen dazu, danach werden 17 weggeräumt. Wie viele bleiben?",
+          "answer": "42",
+          "suffix": "Briefe",
+          "hint": "Rechne zuerst 38 + 21 und ziehe dann 17 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              38,
+              21,
+              17
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 42
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 8 Gruppen mit jeweils 4 Briefe. Wie viele sind es zusammen?",
+          "answer": "32",
+          "suffix": "Briefe",
+          "hint": "Rechne 8 · 4.",
+          "equationTokens": [
+            "8",
+            "×",
+            "4",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              8,
+              4
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 32
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 1 € + 3 × 2 €",
+            "2 + 1 € + 2 €",
+            "3 × 3 €"
+          ],
+          "prompt": "Clara kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              1,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 8
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "10a189677f2347bb02",
+      "source": "curated"
+    },
+    {
+      "title": "Filmabend im Kinderkino",
+      "sceneAlt": "Illustriertes Kinderkino mit Filmplakaten",
+      "sceneImage": "/assets/kinderkino-scene.png",
+      "boards": [
+        {
+          "title": "Vorstellungen",
+          "rows": [
+            {
+              "label": "Nachmittag",
+              "value": "9–16 Uhr"
+            },
+            {
+              "label": "Abend",
+              "value": "9–19 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Kinokasse",
+          "rows": [
+            {
+              "label": "Kinderkarte",
+              "value": "5 €"
+            },
+            {
+              "label": "Popcorn",
+              "value": "3 €"
+            },
+            {
+              "label": "Apfelschorle",
+              "value": "2 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet die Abendvorstellung?",
+          "answer": "19",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Vorstellungen“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              19
+            ],
+            "operators": [],
+            "claim": 19
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Paul kauft 2-mal Kinderkarte und 3-mal Popcorn. Wie viel bezahlt Paul?",
+          "answer": "19",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "5 €",
+            "+",
+            "3",
+            "×",
+            "3 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              5,
+              3,
+              3
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 19
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 45 Sitzplätze da. 10 kommen dazu, danach werden 22 weggeräumt. Wie viele bleiben?",
+          "answer": "33",
+          "suffix": "Sitzplätze",
+          "hint": "Rechne zuerst 45 + 10 und ziehe dann 22 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              45,
+              10,
+              22
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 33
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 6 Gruppen mit jeweils 7 Sitzplätze. Wie viele sind es zusammen?",
+          "answer": "42",
+          "suffix": "Sitzplätze",
+          "hint": "Rechne 6 · 7.",
+          "equationTokens": [
+            "6",
+            "×",
+            "7",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              6,
+              7
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 42
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 5 € + 3 × 3 €",
+            "2 + 5 € + 3 €",
+            "3 × 8 €"
+          ],
+          "prompt": "Paul kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              5,
+              3,
+              3
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 19
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "5a70da694caf86a102",
+      "source": "curated"
+    },
+    {
+      "title": "Pflanzen im Gartencenter",
+      "sceneAlt": "Illustriertes Gartencenter mit Blumen und Pflanzen",
+      "sceneImage": "/assets/gartencenter-scene.png",
+      "boards": [
+        {
+          "title": "Öffnungszeiten",
+          "rows": [
+            {
+              "label": "Freitag",
+              "value": "9–18 Uhr"
+            },
+            {
+              "label": "Samstag",
+              "value": "9–15 Uhr"
+            }
+          ]
+        },
+        {
+          "title": "Pflanzenmarkt",
+          "rows": [
+            {
+              "label": "Kräutertopf",
+              "value": "3 €"
+            },
+            {
+              "label": "Blumensamen",
+              "value": "2 €"
+            },
+            {
+              "label": "Gießkanne",
+              "value": "6 €"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann endet der Samstag?",
+          "answer": "15",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel „Öffnungszeiten“.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              15
+            ],
+            "operators": [],
+            "claim": 15
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "money",
+          "prompt": "Anna kauft 2-mal Kräutertopf und 3-mal Blumensamen. Wie viel bezahlt Anna?",
+          "answer": "12",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": [
+            "2",
+            "×",
+            "3 €",
+            "+",
+            "3",
+            "×",
+            "2 €",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              3,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 12
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "steps",
+          "prompt": "Zuerst sind 29 Töpfe da. 24 kommen dazu, danach werden 16 weggeräumt. Wie viele bleiben?",
+          "answer": "37",
+          "suffix": "Töpfe",
+          "hint": "Rechne zuerst 29 + 24 und ziehe dann 16 ab.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              29,
+              24,
+              16
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 37
+          },
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 5 Gruppen mit jeweils 8 Töpfe. Wie viele sind es zusammen?",
+          "answer": "40",
+          "suffix": "Töpfe",
+          "hint": "Rechne 5 · 8.",
+          "equationTokens": [
+            "5",
+            "×",
+            "8",
+            "="
+          ],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              5,
+              8
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 40
+          },
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": []
+        },
+        {
+          "type": "check",
+          "responseType": "multiple",
+          "options": [
+            "2 × 3 € + 3 × 2 €",
+            "2 + 3 € + 2 €",
+            "3 × 5 €"
+          ],
+          "prompt": "Anna kauft genau wie in Aufgabe 2 ein. Welche Rechnung passt?",
+          "answer": "0",
+          "suffix": "",
+          "hint": "Achte darauf, wie oft jeder Artikel gekauft wird.",
+          "equationTokens": [],
+          "validation": {
+            "correctOption": 0,
+            "numbers": [
+              2,
+              3,
+              3,
+              2
+            ],
+            "operators": [
+              "*",
+              "+",
+              "*"
+            ],
+            "claim": 12
+          },
+          "requireEquationInputs": false
+        }
+      ],
+      "bankId": "f3fb9475f081102215",
+      "source": "curated"
+    },
+    {
+      "title": "Basteln beim Klassenfest",
+      "sceneAlt": "Kinder basteln an Tischen beim Klassenfest. Daneben stehen zwei Informationstafeln.",
+      "sceneImage": "/generated/6cea3dc046164ac3eb.png",
+      "boards": [
+        {
+          "title": "Verkaufsstand",
+          "rows": [
+            {
+              "label": "Freundschaftsband",
+              "value": "3 €"
+            },
+            {
+              "label": "Papierstern",
+              "value": "2 €"
+            },
+            {
+              "label": "Glitzerkarte",
+              "value": "4 €"
+            },
+            {
+              "label": "Bunte Karte",
+              "value": "38 Karten"
+            }
+          ]
+        },
+        {
+          "title": "Basteltisch",
+          "rows": [
+            {
+              "label": "Neue Karten",
+              "value": "24 Karten"
+            },
+            {
+              "label": "Verschenkte Karten",
+              "value": "15 Karten"
+            },
+            {
+              "label": "Sternpackung",
+              "value": "6 Sterne"
+            },
+            {
+              "label": "Tische mit Sternpackungen",
+              "value": "4 Tische"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wie viele bunte Karten sind am Verkaufsstand da?",
+          "answer": "38",
+          "suffix": "Karten",
+          "hint": "Schau auf die Tafel „Verkaufsstand“.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              38
+            ],
+            "operators": [],
+            "claim": 38,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "money",
+          "prompt": "Mia kauft ein Freundschaftsband, einen Papierstern und eine Glitzerkarte. Wie viel bezahlt sie?",
+          "answer": "9",
+          "suffix": "€",
+          "hint": "Addiere die drei Preise.",
+          "equationTokens": [
+            "3 €",
+            " + ",
+            "2 €",
+            " + ",
+            "4 €",
+            " = ",
+            "9 €"
+          ],
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              3,
+              2,
+              4
+            ],
+            "operators": [
+              "+",
+              "+"
+            ],
+            "claim": 9,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "steps",
+          "prompt": "Es sind 38 bunte Karten da. Es kommen 24 neue Karten dazu. Danach werden 15 Karten verschenkt. Wie viele Karten bleiben?",
+          "answer": "47",
+          "suffix": "Karten",
+          "hint": "Erst kommen Karten dazu, dann gehen Karten weg.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              38,
+              24,
+              15
+            ],
+            "operators": [
+              "+",
+              "-"
+            ],
+            "claim": 47,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "multiply",
+          "prompt": "An 4 Tischen liegt je eine Sternpackung mit 6 Sternen. Wie viele Sterne sind das zusammen?",
+          "answer": "24",
+          "suffix": "Sterne",
+          "hint": "4-mal 6 rechnen.",
+          "equationTokens": [
+            "4",
+            " · ",
+            "6",
+            " = ",
+            "24"
+          ],
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              4,
+              6
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 24,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "check",
+          "prompt": "Kann das stimmen? Fünf Freundschaftsbänder kosten zusammen 12 €.",
+          "answer": "nein",
+          "suffix": "",
+          "hint": "Ein Freundschaftsband kostet 3 €.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "binary",
+          "options": [
+            "ja",
+            "nein"
+          ],
+          "validation": {
+            "numbers": [
+              5,
+              3
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 12,
+            "correctOption": 1
+          }
+        }
+      ],
+      "bankId": "e898546a5bc19051f5",
+      "source": "ai"
+    },
+    {
+      "title": "Klassenfest am Kuchenstand",
+      "sceneAlt": "Ein freundlicher Kuchenstand beim Klassenfest mit Kindern, Tabletts und Getränken.",
+      "imagePrompt": "Breite, freundliche Aquarellillustration eines Klassenfests auf dem Schulhof mit einem kleinen Kuchenstand, Muffins, Brezen, Saftbechern und Kindern. Warme, helle Farben, keine Schrift, keine Zahlen, keine Logos und kein UI. Links und rechts viel freier Platz für HTML-Tafeln.",
+      "boards": [
+        {
+          "title": "Kuchenstand",
+          "rows": [
+            {
+              "label": "Gebackene Muffins",
+              "value": "30"
+            },
+            {
+              "label": "Verkaufte Muffins",
+              "value": "12"
+            },
+            {
+              "label": "Breze",
+              "value": "2 €"
+            },
+            {
+              "label": "Sandwich",
+              "value": "6 €"
+            }
+          ]
+        },
+        {
+          "title": "Vorräte",
+          "rows": [
+            {
+              "label": "Saftbecher am Anfang",
+              "value": "24"
+            },
+            {
+              "label": "Ausgeteilte Saftbecher",
+              "value": "7"
+            },
+            {
+              "label": "Verschüttete Saftbecher",
+              "value": "5"
+            },
+            {
+              "label": "Brötchen auf einem Tablett",
+              "value": "5"
+            }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wie viele Muffins sind noch da?",
+          "answer": "18",
+          "suffix": " Muffins",
+          "hint": "Schau auf die Tafel Kuchenstand.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              30,
+              12
+            ],
+            "operators": [
+              "-"
+            ],
+            "claim": 18,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "money",
+          "prompt": "Lina hat 10 €. Sie kauft ein Sandwich und eine Breze. Wie viel Geld bleibt übrig?",
+          "answer": "2",
+          "suffix": " €",
+          "hint": "Ziehe beide Preise von 10 € ab.",
+          "equationTokens": [
+            "10 €",
+            "-",
+            "6 €",
+            "-",
+            "2 €",
+            "=",
+            "2 €"
+          ],
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              10,
+              6,
+              2
+            ],
+            "operators": [
+              "-",
+              "-"
+            ],
+            "claim": 2,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "steps",
+          "prompt": "Wie viele Saftbecher sind noch da?",
+          "answer": "12",
+          "suffix": " Saftbecher",
+          "hint": "Erst wurden Becher ausgeteilt, dann sind welche verschüttet.",
+          "equationTokens": [
+            "24",
+            "-",
+            "7",
+            "-",
+            "5",
+            "=",
+            "12"
+          ],
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              24,
+              7,
+              5
+            ],
+            "operators": [
+              "-",
+              "-"
+            ],
+            "claim": 12,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "multiply",
+          "prompt": "Es gibt 4 Tabletts mit je 5 Brötchen. Wie viele Brötchen sind das?",
+          "answer": "20",
+          "suffix": " Brötchen",
+          "hint": "Gleich viele Brötchen auf jedem Tablett.",
+          "equationTokens": [
+            "4",
+            "*",
+            "5",
+            "=",
+            "20"
+          ],
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [
+              4,
+              5
+            ],
+            "operators": [
+              "*"
+            ],
+            "claim": 20,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "check",
+          "prompt": "Kann das stimmen? Drei Kinder bringen je 6 Servietten mit. Dazu kommen noch 2 Servietten. Das sind 20 Servietten.",
+          "answer": "ja",
+          "suffix": "",
+          "hint": "Rechne erst 3 mal 6, dann plus 2.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "binary",
+          "options": [
+            "ja",
+            "nein"
+          ],
+          "validation": {
+            "numbers": [
+              3,
+              6,
+              2
+            ],
+            "operators": [
+              "*",
+              "+"
+            ],
+            "claim": 20,
+            "correctOption": 0
+          }
+        }
+      ],
+      "sceneImage": "/generated/b9ee668354d7a1c219.png",
+      "source": "ai",
+      "bankId": "0d5267346fc42c9892"
+    }
+  ]
+}

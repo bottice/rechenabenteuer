@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "scene": {
+    "id": "besuch-in-der-buecherei",
+    "title": "Besuch in der Bücherei",
+    "sceneAlt": "Freundliche Kinderbücherei mit Bücherregalen",
+    "images": [
+      {
+        "id": "example-image",
+        "url": "/assets/example-library.png",
+        "alt": "Freundliche Kinderbücherei mit Bücherregalen",
+        "createdAt": "2026-01-01T10:00:00.000Z"
+      }
+    ]
+  },
+  "rounds": [
+    {
+      "id": "example-round-01",
+      "createdAt": "2026-01-01T10:00:00.000Z",
+      "source": "curated",
+      "sceneImage": "/assets/example-library.png",
+      "boards": [
+        {
+          "title": "Öffnungszeiten",
+          "rows": [
+            { "label": "Montag", "value": "9–16 Uhr" },
+            { "label": "Freitag", "value": "9–18 Uhr" }
+          ]
+        },
+        {
+          "title": "Bücherflohmarkt",
+          "rows": [
+            { "label": "Buch", "value": "2 €" },
+            { "label": "Lesezeichen", "value": "1 €" },
+            { "label": "Stoffbeutel", "value": "3 €" }
+          ]
+        }
+      ],
+      "tasks": [
+        {
+          "type": "read",
+          "prompt": "Wann schließt die Bücherei am Freitag?",
+          "answer": "18",
+          "suffix": "Uhr",
+          "hint": "Schau auf die Tafel Öffnungszeiten.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [18],
+            "operators": [],
+            "claim": 18,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "money",
+          "prompt": "Lea kauft 3 Bücher und 2 Lesezeichen. Wie viel bezahlt sie?",
+          "answer": "8",
+          "suffix": "€",
+          "hint": "Berechne beide Preise und addiere sie.",
+          "equationTokens": ["3", "×", "2 €", "+", "2", "×", "1 €", "="],
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [3, 2, 2, 1],
+            "operators": ["*", "+", "*"],
+            "claim": 8,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "steps",
+          "prompt": "Auf einem Tisch liegen 24 Bücher. 7 werden verkauft, dann kommen 6 dazu. Wie viele liegen dort?",
+          "answer": "23",
+          "suffix": "Bücher",
+          "hint": "Ziehe zuerst 7 ab und addiere danach 6.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [24, 7, 6],
+            "operators": ["-", "+"],
+            "claim": 23,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "multiply",
+          "prompt": "In 5 Regalen stehen jeweils 6 neue Bücher. Wie viele Bücher sind es?",
+          "answer": "30",
+          "suffix": "Bücher",
+          "hint": "Rechne 5 mal 6.",
+          "equationTokens": ["5", "×", "6", "="],
+          "requireEquationInputs": true,
+          "responseType": "number",
+          "options": [],
+          "validation": {
+            "numbers": [5, 6],
+            "operators": ["*"],
+            "claim": 30,
+            "correctOption": 0
+          }
+        },
+        {
+          "type": "check",
+          "prompt": "Kann das stimmen? Zwei Bücher und drei Lesezeichen kosten zusammen 7 €.",
+          "answer": "ja",
+          "suffix": "",
+          "hint": "Berechne den Preis und vergleiche ihn mit 7 €.",
+          "equationTokens": [],
+          "requireEquationInputs": false,
+          "responseType": "binary",
+          "options": [],
+          "validation": {
+            "numbers": [2, 2, 3, 1],
+            "operators": ["*", "+", "*"],
+            "claim": 7,
+            "correctOption": 0
+          }
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-01-01T10:00:00.000Z"
+}

@@ -1,0 +1,45 @@
+name: Bug report
+description: Report reproducible incorrect behavior
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for helping improve RechenAbenteuer.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the observed and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      placeholder: |
+        1. Open …
+        2. Click …
+        3. Observe …
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: Chrome 128 on macOS 15
+    validations:
+      required: true
+  - type: dropdown
+    id: ai-mode
+    attributes:
+      label: Content mode
+      options:
+        - Question-bank practice
+        - Neue AI-Aufgaben
+        - Unknown
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console output or screenshots
+      description: Remove API keys and personal information before attaching anything.

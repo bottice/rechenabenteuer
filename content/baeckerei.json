@@ -1,0 +1,67 @@
+{
+  "slug": "baeckerei",
+  "title": "Einkaufen in der Bäckerei",
+  "subtitle": "Mathematik 2. Klasse",
+  "scene_title": "BÄCKEREI MORGENSONNE",
+  "accent": "#D98635",
+  "accent_dark": "#9B5421",
+  "light": "#FBE8CE",
+  "illustration": "bread",
+  "info_boxes": [
+    {
+      "title": "Preisliste",
+      "lines": ["Brezel .......... 2 €", "Brötchen ........ 1 €", "Kuchenstück ..... 3 €"]
+    },
+    {
+      "title": "Öffnungszeiten",
+      "lines": ["Montag–Freitag", "7.00–17.00 Uhr", "Samstag", "7.00–13.00 Uhr"]
+    }
+  ],
+  "tasks": [
+    {
+      "number": 1,
+      "kind": "reading",
+      "prompt": "Lies die Schilder und beantworte die Fragen.",
+      "subtasks": [
+        {"text": "a) Was kostet ein Kuchenstück?", "answer": "3 €"},
+        {"text": "b) Wann schließt die Bäckerei am Samstag?", "answer": "13.00 Uhr"}
+      ]
+    },
+    {
+      "number": 2,
+      "kind": "addition",
+      "prompt": "Lina kauft 3 Brezeln und 2 Kuchenstücke. Wie viel bezahlt sie?",
+      "calculation": "3 × 2 + 2 × 3 = 12",
+      "answer": "Lina bezahlt 12 €.",
+      "operands": [3, 2, 2, 3],
+      "result": 12
+    },
+    {
+      "number": 3,
+      "kind": "subtraction",
+      "prompt": "Am Morgen liegen 76 Brötchen im Korb. 28 werden verkauft. Wie viele sind noch da?",
+      "calculation": "76 − 28 = 48",
+      "answer": "Es sind noch 48 Brötchen da.",
+      "operands": [76, 28],
+      "result": 48
+    },
+    {
+      "number": 4,
+      "kind": "multiplication",
+      "prompt": "Auf 5 Blechen liegen jeweils 8 Brezeln. Wie viele Brezeln sind das zusammen?",
+      "calculation": "5 × 8 = 40",
+      "answer": "Zusammen sind es 40 Brezeln.",
+      "operands": [5, 8],
+      "result": 40
+    },
+    {
+      "number": 5,
+      "kind": "reasoning",
+      "prompt": "Kann das stimmen? Ben kauft 2 Brezeln und 2 Brötchen und bezahlt 5 €.",
+      "calculation": "2 × 2 + 2 × 1 = 6",
+      "answer": "Nein. Ben müsste 6 € bezahlen.",
+      "operands": [2, 2, 2, 1],
+      "result": 6
+    }
+  ]
+}

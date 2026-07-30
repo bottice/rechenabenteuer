@@ -1,0 +1,17 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+node_modules
+dist
+runtime
+data/history/scenes
+playwright-report
+test-results
+coverage
+tmp
+build
+output
+*.log
+.DS_Store

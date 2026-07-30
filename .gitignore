@@ -1,0 +1,87 @@
+# macOS and editor metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend test artifacts
+playwright-report/
+test-results/
+coverage/
+.nyc_output/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# LaTeX generated sources and intermediate files
+build/
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Rendered QA images; keep only the directory marker
+tmp/*
+!tmp/pdfs/
+tmp/pdfs/*
+!tmp/pdfs/.gitkeep
+
+# Runtime AI image cache
+runtime/
+
+# Per-user exercise history
+data/history/scenes/*
+!data/history/scenes/.gitkeep
+
+# Generated worksheet and export artifacts
+output/
+
+# Local source material unrelated to the product repository
+codex-for-every-role-tool-workflow.txt
+dw-berlin-pride-attack.txt
+scripts/create_article_pdf.py
+scripts/create_dw_article_pdf.py
+
+# Generic temporary files
+*.tmp
+*.temp
+*.bak
+*.orig

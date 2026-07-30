@@ -1,0 +1,18 @@
+name: rechenabenteuer
+
+services:
+  app:
+    build:
+      context: .
+    ports:
+      - "5173:5173"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 5173
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_TEXT_MODEL: ${OPENAI_TEXT_MODEL:-gpt-5.6-terra}
+      OPENAI_IMAGE_MODEL: ${OPENAI_IMAGE_MODEL:-gpt-image-2}
+    volumes:
+      - ./runtime:/app/runtime
+      - ./data/history/scenes:/app/data/history/scenes
+    restart: unless-stopped

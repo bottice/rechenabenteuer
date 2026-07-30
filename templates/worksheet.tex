@@ -1,0 +1,110 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=10mm,bottom=10mm,left=13mm,right=13mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{calc}
+\usepackage{microtype}
+\pagestyle{empty}
+\renewcommand{\familydefault}{\sfdefault}
+\setlength{\parindent}{0pt}
+\input{\WorksheetDataFile}
+\definecolor{paper}{HTML}{FBFAF4}
+\definecolor{ink}{HTML}{253139}
+\definecolor{accent}{HTML}{5D9755}
+\definecolor{darkgreen}{HTML}{356D3B}
+\definecolor{mustard}{HTML}{D4A12B}
+\definecolor{brick}{HTML}{B85B45}
+\definecolor{pale}{HTML}{F2E7A4}
+\definecolor{rulegray}{HTML}{89979D}
+\pagecolor{paper}\color{ink}
+
+\newcommand{\badge}[2]{\tikz[baseline=(n.base)]\node[
+ rounded corners=1.2pt,fill=#1,text=white,minimum width=6.5mm,
+ minimum height=6.5mm,inner sep=0pt,font=\bfseries\small](n){#2};}
+\newcommand{\linefill}[1]{\tikz[baseline=-1pt]\draw[rulegray,line width=.45pt](0,0)--(#1,0);}
+\newcommand{\grid}{\begin{tikzpicture}[baseline]\foreach \x in {0,...,15}
+ {\draw[rulegray!65,line width=.3pt](\x*4.8mm,0)--(\x*4.8mm,4.8mm);}
+ \draw[rulegray!65,line width=.3pt](0,0)rectangle(72mm,4.8mm);\end{tikzpicture}}
+\newcommand{\task}[3]{\begin{minipage}[t]{8mm}\badge{#1}{#2}\end{minipage}
+ \begin{minipage}[t]{\dimexpr\linewidth-9mm\relax}
+ \fontsize{10.2}{12.2}\selectfont #3\end{minipage}\par}
+\newcommand{\studentwork}{\vspace{1.2mm}\hspace*{9mm}{\small Rechnung:\ \grid}\par
+ \vspace{1.5mm}\hspace*{9mm}{\small Antwort:\ \linefill{116mm}}\par}
+\newcommand{\solutionwork}[2]{\vspace{1mm}\hspace*{9mm}{\small\color{darkgreen}
+ \textbf{Rechnung:} #1}\par\vspace{1mm}\hspace*{9mm}{\small\color{darkgreen}
+ \textbf{Antwort:} #2}\par}
+
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay]
+ \fill[accent](current page.north west)rectangle([yshift=-12mm]current page.north east);
+ \path[fill=accent!80!black]([yshift=-11.6mm]current page.north west)
+ ..controls +(35mm,3mm)and+(-35mm,-2mm)..
+ ([yshift=-12mm]current page.north east)--([yshift=-9mm]current page.north east)
+ --([yshift=-9mm]current page.north west)--cycle;
+\end{tikzpicture}
+\vspace*{1mm}{\color{darkgreen}\fontsize{17}{20}\selectfont\bfseries\WorksheetTitle}
+\hfill{\scriptsize\ifsolutions\textbf{LÖSUNGEN}\else
+Name:\ \linefill{30mm}\quad Datum:\ \linefill{20mm}\fi}\par\vspace{4mm}
+
+\begin{tikzpicture}
+ \path[fill=pale!62,draw=darkgreen,line width=.8pt,rounded corners=2mm]
+ (0,0)rectangle(\linewidth,50mm);
+ \path[fill=pale,draw=darkgreen,line width=.7pt]
+ (6mm,41mm)--(117mm,41mm)--(120mm,47mm)--(8mm,47mm)--cycle;
+ \node[anchor=west,font=\bfseries\fontsize{16}{18}\selectfont,text=darkgreen]
+ at(11mm,44mm){\SceneTitle};
+ % originale Verkäuferin und Theke
+ \path[fill=accent!35,draw=ink](70mm,6mm)rectangle(105mm,29mm);
+ \draw[ink,line width=1pt](67mm,6mm)--(108mm,6mm);
+ \fill[brick!35,draw=ink](87mm,26mm)circle(7mm);
+ \draw[ink](81mm,29mm)..controls(82mm,36mm)and(92mm,36mm)..(94mm,29mm);
+ \fill[ink](84mm,27mm)circle(.6mm);\fill[ink](89mm,27mm)circle(.6mm);
+ \draw[ink](84mm,24mm)..controls(86mm,22.8mm)and(88mm,23mm)..(90mm,24mm);
+ \draw[ink](80mm,6mm)..controls(81mm,19mm)and(93mm,20mm)..(96mm,6mm);
+ \node[font=\bfseries\small,text=brick,rotate=7]at(87mm,36mm){KASSE};
+ % originales Brot
+ \path[fill=mustard!55,draw=ink,line width=1pt](149mm,35mm)
+ ..controls(153mm,45mm)and(176mm,45mm)..(180mm,35mm)
+ ..controls(177mm,25mm)and(153mm,25mm)..cycle;
+ \draw[brick,line width=1.4pt](158mm,39mm)--(163mm,44mm);
+ \draw[brick,line width=1.4pt](169mm,39mm)--(174mm,44mm);
+ \fill[ink](160mm,34mm)circle(.65mm);\fill[ink](171mm,34mm)circle(.65mm);
+ \draw[ink](163mm,31mm)..controls(166mm,28.5mm)and(169mm,29mm)..(172mm,31mm);
+ \node[anchor=south west,fill=white,draw=darkgreen,rounded corners=1mm,
+ text width=50mm,minimum height=24mm,inner sep=2mm,font=\fontsize{8.4}{10}\selectfont]
+ at(6mm,4mm){\textbf{\InfoOneTitle}\\[1mm]\InfoOneLines};
+ \node[anchor=south west,fill=white,draw=darkgreen,rounded corners=1mm,
+ text width=50mm,minimum height=24mm,inner sep=2mm,font=\fontsize{8.4}{10}\selectfont]
+ at(119mm,4mm){\textbf{\InfoTwoTitle}\\[1mm]\InfoTwoLines};
+\end{tikzpicture}
+
+\vspace{3.5mm}
+\task{darkgreen}{1}{\TaskOnePrompt}\vspace{1mm}
+\hspace*{9mm}\begin{minipage}{\dimexpr\linewidth-10mm\relax}\small
+a)\ \TaskOneA\hfill\ifsolutions{\color{darkgreen}\bfseries\TaskOneAnswerA}
+\else\linefill{54mm}\fi\par\vspace{1.5mm}
+b)\ \TaskOneB\hfill\ifsolutions{\color{darkgreen}\bfseries\TaskOneAnswerB}
+\else\linefill{54mm}\fi\end{minipage}
+
+\vspace{3.8mm}\task{mustard}{2}{\TaskTwoPrompt}
+\ifsolutions\solutionwork{\TaskTwoCalculation}{\TaskTwoAnswer}\else\studentwork\fi
+\vspace{3.8mm}\task{darkgreen}{3}{\TaskThreePrompt}
+\ifsolutions\solutionwork{\TaskThreeCalculation}{\TaskThreeAnswer}\else\studentwork\fi
+\vspace{3.8mm}\task{brick}{4}{\TaskFourPrompt}
+\ifsolutions\solutionwork{\TaskFourCalculation}{\TaskFourAnswer}\else\studentwork\fi
+\vspace{3.8mm}
+\begin{tikzpicture}
+ \fill[accent!22,rounded corners=1mm](0,0)rectangle(\linewidth,21mm);
+ \node[anchor=north west,inner sep=2mm,text width=\dimexpr\linewidth-5mm\relax]
+ at(0,21mm){\task{mustard}{5}{\TaskFivePrompt}
+ \ifsolutions\solutionwork{\TaskFiveCalculation}{\TaskFiveAnswer}
+ \else\vspace{1.5mm}\hspace*{9mm}\linefill{143mm}\par
+ \vspace{3mm}\hspace*{9mm}\linefill{143mm}\fi};
+\end{tikzpicture}
+\vfill{\scriptsize\color{rulegray}Originales Übungsmaterial \enspace|\enspace Zahlenraum 100
+\enspace|\enspace Einmaleins bis 10
+\hfill Seite 1}
+\end{document}
