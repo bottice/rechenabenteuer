@@ -21,14 +21,22 @@ function roundId(round) {
 
 async function readBank() {
   try {
-    return JSON.parse(await fs.readFile(BANK_FILE, "utf8"));
+    return filterUnavailableVercelImages(JSON.parse(await fs.readFile(BANK_FILE, "utf8")));
   } catch (error) {
     if (error.code !== "ENOENT") throw error;
     if (process.env.VERCEL) {
-      return JSON.parse(await fs.readFile(BUNDLED_BANK_FILE, "utf8"));
+      return filterUnavailableVercelImages(JSON.parse(await fs.readFile(BUNDLED_BANK_FILE, "utf8")));
     }
     return { schemaVersion: 1, rounds: [] };
   }
+}
+
+function filterUnavailableVercelImages(document) {
+  if (!process.env.VERCEL) return document;
+  return {
+    ...document,
+    rounds: document.rounds.filter((round) => !round.sceneImage?.startsWith("/generated/")),
+  };
 }
 
 async function writeBank(document) {

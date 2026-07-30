@@ -85,3 +85,5 @@ scripts/create_dw_article_pdf.py
 *.temp
 *.bak
 *.orig
+.vercel/
+.env.local
